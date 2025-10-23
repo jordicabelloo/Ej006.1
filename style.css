@@ -19,7 +19,7 @@ h1,p{ margin:0; }
   background:var(--bg);
   border:var(--border);
   display:flex;
-  align-items:flex-start;
+  align-items:center;
   padding:28px;
 }
 .item-1{ grid-column:1 / -1; }
@@ -27,17 +27,18 @@ h1,p{ margin:0; }
 
 .item-3{ flex-direction:column; }
 .grid-container-2{
-  display:grid;
-  grid-template-columns: repeat(3, max-content);  /* 3 en la primera fila */
-  grid-auto-rows: max-content;
-  grid-auto-flow: row;                             /* rellena por filas */
-  justify-content:center;                          /* centrar todo el bloque */
-  gap: 20px 28px;                                  /* row/column gap */
-  margin-top: 16px;
+display: flex;
+flex-wrap: nowrap;
+justify-content: space-between;
+align-items: center;
+gap: 24px;
+
 }
 .sub-item{
   background: var(--card);
   padding: 10px 20px;
   border-radius:4px;
   box-shadow:0 0 0 1px rgba(0,0,0,.06) inset;
+  white-space: nowrap;
+  flex: 0 0 auto;
 }
